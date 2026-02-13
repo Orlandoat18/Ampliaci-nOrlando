@@ -1,4 +1,4 @@
-package daw.entregas;
+package entregas;
 
 public class CalculadoraException extends Exception {
     public CalculadoraException(String message) {

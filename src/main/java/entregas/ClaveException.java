@@ -1,4 +1,4 @@
-package daw.entregas;
+package entregas;
 
 public class ClaveException extends Exception {
     public ClaveException(String message) {

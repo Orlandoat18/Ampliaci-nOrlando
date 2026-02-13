@@ -1,4 +1,4 @@
-package daw.entregas;
+package entregas;
 
 public class InputMismatchException extends Exception {
     public InputMismatchException(String message) {

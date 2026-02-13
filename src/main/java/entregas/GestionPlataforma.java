@@ -1,7 +1,4 @@
-package daw.entregas;
-
-import daw.entregas.accesoException;
-import daw.entregas.ClaveException;
+package entregas;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;

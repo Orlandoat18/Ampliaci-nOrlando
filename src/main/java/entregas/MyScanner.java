@@ -1,4 +1,4 @@
-package daw.entregas;
+package entregas;
 
 import java.util.InputMismatchException;
 import java.util.Scanner;

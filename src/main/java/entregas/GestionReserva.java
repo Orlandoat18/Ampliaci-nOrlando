@@ -44,6 +44,7 @@ public class GestionReserva {
     }
     
     public static void addReserva() {
+        
         boolean correcto;
         LocalDate fecha_creacion = null;
         do {
@@ -59,10 +60,11 @@ public class GestionReserva {
         
         TipoReserva tipo_reserva = Utilidades.pedirEnum(TipoReserva.class, "Escoja el tipo de habitación: ");
         
-        String contenido = sc.pideTexto("Ingrese el contenido de la reserva: ");
+        String identificador = sc.pideTexto("Ingrese el identificador: ");
+        String nombreCliente = sc.pideTexto("Ingrese el contenido de la reserva: ");
         
-        if (contador < Reserva.length) {
-            Reserva[contador] = new Reserva(Reserva, tipo_reserva, contenido);
+        if (contador < registros.length) {
+            registros[contador] = new Reserva(identificador, nombreCliente, fecha_creacion, tipo_reserva);
             contador++;
         } else {
             System.out.println("La lista de registros ya esta llena.");
@@ -78,18 +80,18 @@ public class GestionReserva {
     }
     public static void filtroYear() {
         int year = sc.pedirNumero("Ingrese el año para filtrar: ");
-        System.out.println(obtenerReservaPorAnio()(year));
+        System.out.println(obtenerReservaPorAnio(year));
     }
     
     public static void filtroMonth() {
         int month = sc.pedirNumero("Ingrese el mes para filtrar: ");
-        System.out.println(obtenerReservaPorMes(month));
+        obtenerReservaPorMes(month);
     }
     
     public static void filtroRango() {
         int min_year = sc.pedirNumero("Ingrese el año mínimo: ");
         int max_year = sc.pedirNumero("Ingrese el año máximo: ");
-        System.out.println(obtenerRegistroEnRango(min_year, max_year));
+        obtenerRegistroEnRango(min_year, max_year);
     }
     
     public static Reserva obtenerReservaPorAnio(int year) {

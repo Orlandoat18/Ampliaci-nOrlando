@@ -1,9 +1,4 @@
-package daw.entregas;
-
-import daw.entregas.CalculadoraException;
-import daw.entregas.MyScanner;
-
-import java.util.Scanner;
+package entregas;
 
 public class CalculadoraBasica {
     private static MyScanner sc = new MyScanner();
